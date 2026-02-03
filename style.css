@@ -1,0 +1,283 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  background: #f7f9fc;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 250px;
+  background: #0b6efb;
+  height: 100vh;
+  padding: 20px 0;
+}
+
+.logo img {
+  width: 160px;
+  display: block;
+  margin: 0 auto 30px;
+}
+
+.menu a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 25px;
+  color: #fff;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.menu a img {
+  width: 18px;
+}
+
+.menu a.active {
+  background: #fff;
+  color: #0b6efb;
+  border-radius: 0 30px 30px 0;
+  opacity: 1;
+}
+
+.menu a.active img {
+  filter: invert(32%) sepia(88%) saturate(4200%) hue-rotate(210deg);
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 25px 40px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.bell,
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #0b6efb;
+}
+
+/* STEPS */
+.steps {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 30px 0 15px;
+}
+
+.step {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid #0b6efb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0b6efb;
+  font-weight: 600;
+}
+
+.step.active {
+  background: #0b6efb;
+  color: #fff;
+}
+
+.arrow {
+  width: 60px;
+  height: 2px;
+  background: #0b6efb;
+}
+
+/* STEP BUTTONS */
+.step-actions {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 10px 22px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.primary {
+  background: #0b6efb;
+  color: #fff;
+}
+
+.outline {
+  background: #fff;
+  border: 1px solid #0b6efb;
+  color: #0b6efb;
+}
+
+/* FORM */
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.left,
+.right {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin: 15px 0 8px;
+}
+
+label span {
+  color: red;
+}
+
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.upload {
+  margin-top: 10px;
+  border: 2px dashed #cfd8e3;
+  height: 180px;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #777;
+}
+
+.upload img {
+  width: 32px;
+  margin-bottom: 8px;
+}
+
+/* SKILLS */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills span {
+  border: 1px solid #0b6efb;
+  color: #0b6efb;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* ACTIONS */
+.actions {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.save {
+  background: #e6ebf2;
+}
+
+/* STEPPER */
+.stepper {
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+  margin: 30px 0 40px;
+}
+
+.step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+/* TOP RIGHT ICONS */
+.top-icons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.top-icons .icon {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+}
+
+.top-icons .profile {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.step-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid #0b6efb;
+  color: #0b6efb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  background: #fff;
+}
+
+.step-circle.active {
+  background: #0b6efb;
+  color: #fff;
+}
+
+.step-arrow {
+  width: 70px;
+  height: 2px;
+  background: #0b6efb;
+  margin-top: 20px;
+}
+
+/* Step buttons */
+.step-btn {
+  padding: 10px 22px;
+  border-radius: 10px;
+  border: 1px solid #0b6efb;
+  background: #fff;
+  color: #0b6efb;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.step-btn.active {
+  background: #0b6efb;
+  color: #fff;
+}
