@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>CV Analyzer</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="assets/Logo_cybergen.png" alt="Cybergen" />
+        </div>
+
+        <nav class="menu">
+            <a href="#"><img src="assets/dashboard.svg"> Dashboard</a>
+            <a href="#"><img src="assets/my_profile.svg"> My Profile</a>
+            <a href="#"><img src="assets/users.svg"> Users</a>
+            <a class="active" href="#"><img src="assets/jobs.svg"> Jobs</a>
+            <a href="#"><img src="assets/marketing.svg"> Marketing</a>
+            <a href="#"><img src="assets/partner_management.svg"> Partner Management</a>
+            <a href="#"><img src="assets/articles.svg"> Articles</a>
+            <a href="#"><img src="assets/rss_feed.svg"> RSS Feed</a>
+            <a href="#"><img src="assets/settings.svg"> Settings</a>
+            <a href="#"><img src="assets/routes.svg"> Route</a>
+            <a href="#"><img src="assets/contact_us.svg"> Contact Us</a>
+            <a href="#"><img src="assets/subscribers.svg"> Subscribers</a>
+            <a href="#"><img src="assets/logout.svg"> Logout</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+        <header class="topbar">
+            <h2>CV Analyzer</h2>
+
+            <div class="top-icons">
+                <img src="assets/notification_bell.svg" alt="Notifications" class="icon" />
+                <img src="assets/profile_photo.svg" alt="Profile" class="profile" />
+            </div>
+        </header>
+
+
+        <!-- STEPS -->
+        <!-- STEPPER -->
+        <div class="stepper">
+            <div class="step-item">
+                <div class="step-circle active">1</div>
+                <button class="step-btn active">Select Job Post</button>
+            </div>
+
+            <div class="step-arrow"></div>
+
+            <div class="step-item">
+                <div class="step-circle">2</div>
+                <button class="step-btn">Analyzer</button>
+            </div>
+
+            <div class="step-item">
+                <div class="step-circle">3</div>
+                <button class="step-btn">Ranked Resume</button>
+            </div>
+        </div>
+
+
+        <!-- FORM -->
+        <section class="content">
+            <div class="left">
+                <label>Select Job <span>*</span></label>
+                <select>
+                    <option>Select Job Post...</option>
+                </select>
+
+                <label>Upload Resume</label>
+                <div class="upload">
+                    <img src="assets/upload.svg" />
+                    <p>Click And Upload Files</p>
+                </div>
+            </div>
+
+            <div class="right">
+                <label>Job Requirements <span>*</span></label>
+                <textarea rows="6">
+Lorem Ipsum Dolor Sit Amet, Consectetur Adipiscing Elit, Sed Do Eiusmod Tempor Incididunt Ut Labore Et Dolore Magna Aliqua.
+      </textarea>
+
+                <label>Skills <span>*</span></label>
+                <div class="skills">
+                    <span>User Research</span>
+                    <span>Wireframing</span>
+                    <span>Digital Art</span>
+                    <span>Responsive Design</span>
+                    <span>Print Design</span>
+                    <span>Logo Design</span>
+                    <span>Branding</span>
+                    <span>Illustration</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="actions">
+            <button class="save">Save</button>
+            <button class="primary">Next</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
